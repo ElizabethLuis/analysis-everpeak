@@ -1,6 +1,6 @@
-# EverPeak Retail Analysis – Sprint 6
+# Mobility Economy Analysis – Sprint 6
 
-Este repositorio contiene el análisis realizado durante el Sprint 6 del caso EverPeak–SilverBasket.
+Este repositorio contiene el análisis realizado durante el Sprint 6 del caso ladb_mobility_economy_project.
 
 El dataset `everpeak_retail` incluye 2,000 órdenes de clientes con valores faltantes, sentinels, outliers y problemas de calidad diseñados para simular datos reales del retail. :contentReference[oaicite:2]{index=2}
 
